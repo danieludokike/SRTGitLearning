@@ -9,3 +9,6 @@ class StudentManager:
     def compute_cgpa(self, unit, score):
         self.cgpa =  score / unit
         
+    def get_cgpa(self):
+        return self.cgpa
+        
